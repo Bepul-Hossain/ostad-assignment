@@ -1,2 +1,0 @@
-Welcome.
-I am showing fro hello.txt file
