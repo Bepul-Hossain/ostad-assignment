@@ -1,0 +1,5 @@
+sudo kind create cluster --config kind-cluster.yaml
+kubectl cluster-info --context kind-ostad-cluster
+sudo kubectl apply -f namespace.yaml
+
+1:35
